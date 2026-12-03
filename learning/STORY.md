@@ -80,16 +80,18 @@ It again selects $`e_0`$. That complete record has probability $`1/64`$ in the t
 
 The base MUB apparatus has orientation-dependent performance. A common independent known laboratory rotation is therefore applied to the pair readout, the third-specimen readout and the reported ray. Haar averaging makes its risk the same at every true direction. A finite setting algorithm with 2304 fair random bits approximates that averaging with a uniform error bound, includes its conditioning fallback and requires stated physical control tolerances. It does not assume an exact Haar sample from finitely many bits.
 
-These are the risks of the worked pair receivers and the lower bound that covers every adaptive single-copy receiver.
+The worked pair receivers can be compared with the optimum over adaptive single-copy receivers.
 
 | Three-specimen receiver | Worst-case expected infidelity |
 |---|---:|
 | Continuous covariant pair-plus-single receiver | $`1907/3600\approx0.529722`$ |
 | Ideal MUB pair-plus-single readout with common Haar setting | About $`0.530124`$ |
 | Explicit finite setting and the stated control-error budget | Below $`0.531375`$ |
-| Every adaptive one-copy protocol | At least $`0.53735011`$ |
+| Best adaptive one-copy protocol | $`0.539457821629\ldots`$, exact |
 
-The last row is not the performance of one selected tomography algorithm. Every adaptive one-copy history induces a product of positive effects. Such effects satisfy a positivity condition after transposing any specimen register. Enlarging the comparator to that larger PPT class makes the lower-bound problem easier. An explicit rational dual certificate bounds even that enlarged class. The exact verifier checks the certificate; a numerical optimizer only guided its discovery. The [finite-budget proof](../science/finite-budget.md) provides the full reduction and qualification that the precise one-copy optimum is still unknown.
+The optimum one-copy receiver uses a mutually unbiased second basis. Whatever the first two outcomes, their squared overlap is $`1/3`$. Their normalized sum and difference define the third measurement. Every third outcome contributes to the final posterior estimate, and only the classical outcomes pass between specimens.
+
+For every second POVM, completeness forces its weighted mean squared overlap to be $`1/3`$. The [exact adaptive converse](../science/adaptive-single-copy.md) bounds the best third-step score by a line in that squared overlap. The chosen second basis makes every history land where the line is attained. The [earlier PPT certificate](../science/finite-budget.md) gives a weaker bound by enlarging the measurement class.
 
 ## What all three specimens can do together
 
@@ -104,7 +106,7 @@ That zero-probability sector still matters. A measurement must sum to the identi
 | Fully joint POVM | $`21/40=0.525000`$, exact |
 | POVM whose individual effects are biseparable | $`1-25/64-\sqrt{6001}/960\approx0.528681`$, exact |
 | Sequential pair and single in either order, or complete fixed-cut separable POVMs | $`1-83/192-3\sqrt{17}/320\approx0.529054`$, exact |
-| Adaptive single-copy measurement | At least $`0.53735011`$ |
+| Adaptive single-copy measurement | $`0.539457821629\ldots`$, exact |
 
 In the second row, each effect may use a mixture of bipartitions. In the third row, each complete fixed-cut POVM uses the same bipartition for every effect. Randomizing among complete fixed-cut POVMs gives the same optimum. Either order of the sequential implementation attains that value. The [measurement hierarchy proof](../science/measurement-hierarchy.md) separates these cases and constructs the attaining effects.
 

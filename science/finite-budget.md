@@ -47,7 +47,7 @@ R_{\mathrm{pair+single}}^{*}(3)
 
 The displayed receiver has worst-case infidelity about $`0.53012400`$, while every adaptive one-copy receiver has worst-case infidelity at least $`0.53735011`$. The certified improvement exceeds $`0.007226`$. A continuous covariant version has the slightly stronger exact risk $`1907/3600`$.
 
-The two-specimen equality and three-specimen separation identify the first total budget at which pair access can improve the qutrit task. The [measurement hierarchy](measurement-hierarchy.md) gives the exact optimum for sequential pair and single measurements in either order. The adaptive one-copy risk at three specimens remains bounded by the certificate below.
+The two-specimen equality and three-specimen separation identify the first total budget at which pair access can improve the qutrit task. The [measurement hierarchy](measurement-hierarchy.md) gives the exact optimum for sequential pair and single measurements in either order. The [exact adaptive theorem](adaptive-single-copy.md) gives the optimum for three separate qutrit measurements. The PPT certificate below provides an independent lower bound.
 
 The measurement architecture is inherited from covariant highest-weight/Keyl measurement and coherent two-copy readout; see [Pelecanos–Spilecki–Wright](https://arxiv.org/abs/2510.07788) and [Zhu–Hayashi](https://arxiv.org/abs/1709.06112). The contribution here is the global finite comparison and its certificate.
 

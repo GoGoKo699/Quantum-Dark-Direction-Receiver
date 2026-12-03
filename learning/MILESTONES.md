@@ -214,23 +214,23 @@ Each milestone is a conceptual target, rather than a claim to cover every techni
 
 **Source pointers:** Anchor §§5.2–5.4 for posterior decisions, [worked receiver](STORY.md#the-third-specimen-changes-the-comparison), [finite pair calculation](../science/finite-budget.md#2-a-three-specimen-attaining-strategy) and [exact sequential optimum](../science/measurement-hierarchy.md).
 
-### M18 — Certifying the entire one-copy comparator
+### M18 — Optimizing the three adaptive single-copy measurements
 
-**Central question:** What converts the three-specimen numerical search into a rigorous all-strategy bound?
+**Central question:** Why does a mutually unbiased second basis followed by a history-dependent third basis attain the exact one-copy optimum?
 
-**Understanding target:** Trace the chain from complete adaptive histories to separable effects, symmetry reduction and a PPT relaxation. Explain why exact rational positivity and dual inequalities certify a fidelity upper bound even though the relaxation's exact optimum is unknown.
+**Understanding target:** Track the posterior score through three measurements. Derive the constraint on the second outcomes' mean squared overlap, and explain how an affine upper bound in that overlap covers every third POVM after every history.
 
 **Dependencies and story role:** M06, M08, M11, M17. It supplies the converse matched to the constructed receiver.
 
-**Conceptual connection:** Numerical optimization proposes a certificate; exact verification makes the class-wide inequality usable. Agreement with a few selected one-copy algorithms would not suffice.
+**Conceptual connection:** The second basis makes every overlap equal to the point where the upper bound and the receiver meet. The earlier PPT certificate supplies an independent comparison.
 
-**Source pointers:** Anchor §2.4 as optimization context; [PPT converse](../science/finite-budget.md#3-a-certificate-covering-every-adaptive-one-copy-strategy), [exact verifier](../verification/check_finite_budget.py) and [verification scope](../verification/README.md).
+**Source pointers:** Anchor §2.4 as optimization context; [optimal adaptive receiver and converse](../science/adaptive-single-copy.md), [exact verifier](../verification/check_adaptive_single_copy.py) and [verification scope](../verification/README.md).
 
 ### M19 — At the first helpful budget, joint access sets the optimum
 
 **Central question:** Why does the fully antisymmetric sector change the best attainable risk even though this source never populates it?
 
-**Understanding target:** Explain how global normalization forces a POVM to cover the fully antisymmetric sector at $`d`$ specimens. For $`d\ge3`$, relate that coverage to a score penalty for effects with a product decomposition across bipartitions. Order the three-qutrit risks for fully joint readout, biseparable effects, fixed-cut or sequential access, and adaptive one-copy readout. Identify the one-copy row as a lower bound.
+**Understanding target:** Explain how global normalization forces a POVM to cover the fully antisymmetric sector at $`d`$ specimens. For $`d\ge3`$, relate that coverage to a score penalty for effects with a product decomposition across bipartitions. Order the three-qutrit risks for fully joint readout, biseparable effects, fixed-cut or sequential access, and adaptive one-copy readout. Identify the matching receiver and converse for the one-copy row.
 
 **Dependencies and story role:** M11, M15–M18. It joins the exact early tie, the determinant-sector obstruction and the qutrit witnesses into the first ideal synthesis.
 
