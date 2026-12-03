@@ -9,7 +9,7 @@ The single educational anchor is Demkowicz-Dobrzański, Górecki and Guţă's 20
 | Milestones | Understanding target | Scientific destination |
 |---|---|---|
 | M01–M12 | State one fair experiment in terms of source, loss, access, budget and symmetry. | [Model](../science/model.md) |
-| M13–M19 | Work through the qutrit pair readout, derive the exact collective score, and see when shared access first helps. | [Pair receiver](../science/receiver.md), [collective minimax](../science/collective-minimax.md) and [measurement hierarchy](../science/measurement-hierarchy.md) |
+| M13–M19 | Work through the qutrit pair readout, derive the exact collective score, and see when shared access first helps. | [Pair receiver](../science/receiver.md), [collective minimax](../science/collective-minimax.md), [adaptive single-copy optimum](../science/adaptive-single-copy.md) and [measurement hierarchy](../science/measurement-hierarchy.md) |
 | M20–M22 | Distinguish exact finite outcome designs from physical implementation with bounded control errors. | [Collective POVM](../science/collective-minimax.md) and [pair implementation](../science/implementation.md) |
 | M23–M28 | Audit the noisy pair estimator, its reference test and the total-risk ledger. | [Memory noise](../science/memory-noise.md) and [paid calibration](../science/calibration.md) |
 | M29–M30 | Connect the ideal result and the calibrated experiment, including the assumptions behind each. | [Limits](../science/limits.md) and [prior work](../references/RELATED_WORK.md) |

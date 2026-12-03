@@ -8,7 +8,7 @@ Three specimens from $`\rho_f=(I-P_f)/2`$ already distinguish four levels of mea
 | POVM with biseparable effects | $`39/64-\sqrt{6001}/960\approx0.528681`$ |
 | Fixed-cut separable, including randomization over complete fixed-cut POVMs | $`109/192-3\sqrt{17}/320\approx0.529054`$ |
 | Sequential pair then single, or single then pair | $`109/192-3\sqrt{17}/320\approx0.529054`$ |
-| Adaptive single-copy | At least $`0.53735011`$ |
+| Adaptive single-copy | $`0.539457821629\ldots`$ [exact](adaptive-single-copy.md) |
 
 A positive effect is **separable across a fixed cut** if it is a sum of positive products across that cut. A **biseparable effect** is a sum of such products, with the cut allowed to vary among its terms. For a fixed-cut POVM, one cut applies to the full normalized measurement. A random choice among complete fixed-cut POVMs has the same optimal fidelity as a fixed-cut POVM here, since all cuts are equivalent under permutation of the specimens. The larger class with biseparable effects imposes the cone constraint on each outcome effect and normalizes the effects jointly. This difference in normalization leads to the strict gap in the table.
 
@@ -45,11 +45,11 @@ Fix the cut $`1|23`$ and let $`C_-`$ project onto the antisymmetric sector of th
 For a normalized single-specimen vector and an antisymmetric pair vector, use a basis preserving the guessed ray $`G=|0\rangle\langle0|`$ to write
 
 ```math
-|a\rangle=\sqrt t\,|0\rangle+\sqrt{1-t}\,|1\rangle,
-\qquad
-|\psi\rangle=x|w_{12}\rangle+y|w_{02}\rangle+z|w_{01}\rangle,
-\qquad
-|w_{ij}\rangle=(|ij\rangle-|ji\rangle)/\sqrt2 .
+\begin{aligned}
+|a\rangle&=\sqrt t\,|0\rangle+\sqrt{1-t}\,|1\rangle,\\
+|\psi\rangle&=x|w_{12}\rangle+y|w_{02}\rangle+z|w_{01}\rangle,\\
+|w_{ij}\rangle&=(|ij\rangle-|ji\rangle)/\sqrt2.
+\end{aligned}
 ```
 
 The determinant weight of $`|a\rangle|\psi\rangle`$ is
@@ -172,7 +172,9 @@ Applying the common laboratory rotation yields this fidelity for every input ray
 
 ## Adaptive single-copy readout and implementation scope
 
-The [released rational certificate](finite-budget.md#3-a-certificate-covering-every-adaptive-one-copy-strategy) bounds the fidelity of every adaptive single-copy receiver by $`0.46264989`$. It includes arbitrary one-copy measurements, biased estimates and adaptive use of classical histories. The fixed-cut fidelity exceeds that bound even with $`\sqrt{17}`$ replaced by $`4`$. The two restricted fidelity deficits below $`19/40`$ are $`(4+9/u_M)/1200`$. They are strictly positive, and $`u_{17}\gt u_9`$ gives the strict ordering between the two restricted optima. The precise single-copy optimum at three specimens remains open here.
+The [adaptive single-copy theorem](adaptive-single-copy.md) gives the exact optimum. A mutually unbiased second basis fixes the overlap of the first two outcomes. These outcomes determine the third basis, and the resulting score meets the converse for arbitrary adaptive single-copy POVMs.
+
+The [earlier rational certificate](finite-budget.md#3-a-certificate-covering-every-adaptive-one-copy-strategy) independently bounds adaptive fidelity by $`0.46264989`$, already below the fixed-cut value. The two restricted fidelity deficits below $`19/40`$ are $`(4+9/u_M)/1200`$. They are strictly positive, and $`u_{17}\gt u_9`$ gives the strict ordering between the two restricted optima.
 
 This hierarchy uses the exact rank-two equal-population model with ideal known controls. [Finite-control implementation](implementation.md) concerns the earlier explicit pair receiver. [Paid calibration](calibration.md) treats a separate operating point with detector readout and memory assumptions.
 

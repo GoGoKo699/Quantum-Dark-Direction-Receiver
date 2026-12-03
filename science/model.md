@@ -48,10 +48,10 @@ The fixed-budget protocol measures every allocated signal pair even when calibra
 |---|---|---|
 | Two specimens give no collective advantage | Global minimax risk $`23/40`$ for unrestricted collective and adaptive one-copy readout | [Finite budgets](finite-budget.md) |
 | Every ideal collective budget | Exact minimax formula in dimension at least two, with the first collective benefit at the dimension for dimensions at least three | [Collective minimax risk](collective-minimax.md) |
-| Three qutrits distinguish four measurement classes | Exact optima for fully joint, effectwise biseparable and fixed-cut or sequential pair-plus-single readout. The adaptive one-copy lower bound is strict. | [Measurement hierarchy](measurement-hierarchy.md) |
+| Three qutrits distinguish four measurement classes | Distinct exact optima for fully joint, effectwise biseparable, fixed-cut or sequential pair-plus-single, and adaptive one-copy readout. | [Measurement hierarchy](measurement-hierarchy.md) |
 | A finite implementation preserves the small-budget gap | Fixed finite quantum outcomes, finite random settings and explicitly bounded control precision | [Implementation](implementation.md) |
 | A fixed 450-outcome receiver tolerates specified memory noise | Global finite risk, with every signal record retained | [Memory noise](memory-noise.md) |
 | Independent calibration can be paid | Explicit total budget, stationarity/independence promises and unconditional failure contributions | [Calibration](calibration.md) |
 | Some memory errors destroy the construction's benefit | Exact exchange ambiguity for SWAP-commuting readouts; entanglement-breaking simulation for sufficiently depolarized storage | [Limits](limits.md) |
 
-The exact three-specimen adaptive one-copy risk remains open. The proved advantages compare specimen use at fixed ideal measurement access or under the declared finite receiver controls.
+The [exact three-specimen adaptive one-copy risk](adaptive-single-copy.md) uses ideal controls. The finite receiver controls and calibration ledger apply to the separately specified pair readout.

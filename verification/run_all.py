@@ -5,7 +5,7 @@ from pathlib import Path
 import subprocess
 import sys
 
-CHECKS = ['check_finite_budget.py','check_calibration.py',
+CHECKS = ['check_finite_budget.py','check_adaptive_single_copy.py','check_calibration.py',
           'check_implementation.py','check_global_bounds.py','check_receiver.py',
           'check_collective_minimax.py']
 

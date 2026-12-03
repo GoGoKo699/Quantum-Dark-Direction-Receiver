@@ -13,9 +13,11 @@ Two qutrits give exact risk $`23/40`$ with either separate or collective measure
 | Fully joint | $`21/40=0.525`$, exact |
 | Individual POVM effects biseparable across possibly different cuts | $`1-25/64-\sqrt{6001}/960\approx0.52868112`$, exact |
 | Fixed-cut separable or sequential joint pair and single in either order | $`1-83/192-3\sqrt{17}/320\approx0.52905422`$, exact |
-| Adaptive single-copy | $`\ge 0.53735011`$, certified lower bound |
+| Adaptive single-copy | $`0.539457821629\ldots`$, [exact](science/adaptive-single-copy.md) |
 
 The broad class with biseparable effects allows different bipartitions across effects of one measurement. Randomizing over complete fixed-cut separable measurements gives the fixed-cut value. The converse uses the fully antisymmetric sector. The source never occupies that sector, but the complete measurement still has to cover it.
+
+The optimal adaptive single-copy receiver uses a mutually unbiased second basis, then chooses the third basis from the first two outcomes. It retains a classical record between measurements and returns the leading posterior ray.
 
 ## Finite control and paid calibration
 
@@ -25,7 +27,7 @@ The [paid-calibration result](science/calibration.md) uses a separate fixed 450-
 
 ## Read the science
 
-Start with the [scientific route](science/README.md) or [model and resource ledger](science/model.md). The [source comparison](references/RELATED_WORK.md) credits the inherited Keyl receiver, two-copy readout and matrix estimator. The new results are the exact finite ray-loss converse and the comparison between measurement classes. The collective theorem concerns ideal measurement access and specimen counts. The finite pair implementation has its own control promises and calibration ledger.
+Start with the [scientific route](science/README.md) or [model and resource ledger](science/model.md). The [source comparison](references/RELATED_WORK.md) credits the inherited Keyl receiver, two-copy readout and matrix estimator. The finite results include a matching receiver and converse for each level of the three-qutrit hierarchy. The collective theorem concerns ideal measurement access and specimen counts. The finite pair implementation has its own control promises and calibration ledger.
 
 ## Learn the complete story
 
