@@ -13,14 +13,7 @@ The corresponding infidelity is approximately $`0.539457821629`$. The receiver u
 ## Attaining receiver
 
 1. Draw a laboratory basis by Haar conjugation and measure the first qutrit in that basis. Record its outcome ray $`a`$.
-2. Measure the second qutrit in a basis mutually unbiased to the first. Record its outcome ray $`b`$. Choose the relative phase so that $`\langle a,b\rangle=t=1/\sqrt{3}`$. For any such pair define
-
-   ~~~math
-   e_+=\frac{a+b}{\sqrt{2+2t}},\qquad
-   e_-=\frac{a-b}{\sqrt{2-2t}}.
-   ~~~
-
-   Choose a unit vector $`e_0`$ orthogonal to both in the same laboratory setting.
+2. Measure the second qutrit in a basis mutually unbiased to the first. Record its outcome ray $`b`$. Choose the relative phase so that $`\langle a,b\rangle=t=1/\sqrt{3}`$. For any such pair use $`e_+=\frac{a+b}{\sqrt{2+2t}}`$ and $`e_-=\frac{a-b}{\sqrt{2-2t}}`$. Choose a unit vector $`e_0`$ orthogonal to both in the same laboratory setting.
 3. Measure the third qutrit in the basis $`e_+,(e_-+e_0)/\sqrt{2},(e_--e_0)/\sqrt{2}`$. With the complete three-outcome record, return the leading eigenray of the posterior score matrix below. Fix phase and eigenspace tie rules in the reference frame before rotating the full receiver.
 
 For the rank-one projectors $`A,B,C`$ of a complete history, define the scaled posterior ray matrix
