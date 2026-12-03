@@ -27,19 +27,19 @@ For the rank-one projectors $`A,B,C`$ of a complete history, define the scaled p
 
 ~~~math
 M(A,B,C)=360\int P_f
-(1-\operatorname{tr}(AP_f))
-(1-\operatorname{tr}(BP_f))
-(1-\operatorname{tr}(CP_f))\,df,
+(1-\mathrm{tr}(AP_f))
+(1-\mathrm{tr}(BP_f))
+(1-\mathrm{tr}(CP_f))\,df,
 ~~~
 
 where Haar ray measure has total mass one. Outcome weights from the POVMs and the likelihood factor $`1/8`$ from $`\rho_f^{\otimes3}`$ enter outside $`M`$. Maximizing posterior fidelity over a guessed ray gives $`\lambda_{\max}(M)`$. Expansion of the Haar moments through order four yields
 
 ~~~math
 \begin{aligned}
-M={}&\bigl(47+5\sum_{X\lt Y}\operatorname{tr}(XY)
-          -2\operatorname{Re}\operatorname{tr}(ABC)\bigr)I\\
-&-19(A+B+C)-\operatorname{tr}(BC)A\\
-&-\operatorname{tr}(AC)B-\operatorname{tr}(AB)C\\
+M={}&\bigl(47+5\sum_{X\lt Y}\mathrm{tr}(XY)
+          -2\mathrm{Re}\mathrm{tr}(ABC)\bigr)I\\
+&-19(A+B+C)-\mathrm{tr}(BC)A\\
+&-\mathrm{tr}(AC)B-\mathrm{tr}(AB)C\\
 &+5\sum_{X\lt Y}(XY+YX)
  -\sum_{\pi\in S_3}X_{\pi(1)}X_{\pi(2)}X_{\pi(3)},
 \end{aligned}
@@ -87,11 +87,11 @@ A rank-one refinement of every one-copy POVM preserves completeness. The refined
 Hold the first two effect rays fixed. Suppose a diagonal matrix $`D(t)`$ satisfies
 
 ~~~math
-M(A,B,C)\preceq\operatorname{tr}(D(t)C)I
+M(A,B,C)\preceq\mathrm{tr}(D(t)C)I
 \quad\text{for every rank-one }C.
 ~~~
 
-Completeness of the third POVM bounds its conditional sum of leading eigenvalues, weighted by the effect strengths, by $`\operatorname{tr}D(t)`$. We construct such a bound with trace at most $`g(t)=g_0+g_2t^2`$, where $`g`$ represents the tangent to $`h(\sqrt{x})`$ at $`x=1/3`$:
+Completeness of the third POVM bounds its conditional sum of leading eigenvalues, weighted by the effect strengths, by $`\mathrm{tr}D(t)`$. We construct such a bound with trace at most $`g(t)=g_0+g_2t^2`$, where $`g`$ represents the tangent to $`h(\sqrt{x})`$ at $`x=1/3`$:
 
 ~~~math
 \begin{aligned}
@@ -100,7 +100,7 @@ g_0&=h(t_*)-\frac{g_2}{3}.
 \end{aligned}
 ~~~
 
-Given first ray $`A`$, the second rank-one POVM satisfies $`\sum_B w_B=3`$ and $`\sum_B w_B t^2=\operatorname{tr}(A)=1`$. Thus the weighted conditional score is at most $`3g_0+g_2=3h(t_*)`$. Summing the first strengths gives a second factor of three. Dividing by $`8\cdot360`$ gives the upper fidelity bound $`h(t_*)/320`$.
+Given first ray $`A`$, the second rank-one POVM satisfies $`\sum_B w_B=3`$ and $`\sum_B w_B t^2=\mathrm{tr}(A)=1`$. Thus the weighted conditional score is at most $`3g_0+g_2=3h(t_*)`$. Summing the first strengths gives a second factor of three. Dividing by $`8\cdot360`$ gives the upper fidelity bound $`h(t_*)/320`$.
 
 ### Conditional dual on the main interval
 
@@ -113,7 +113,7 @@ z(q)=\frac{l(q)+n(q)
 
 Use $`d_-=z(1/2)+z'(1/2)/2`$ and $`d_0=z(1/2)-z'(1/2)/2`$. These weights give equality on the two equal-mixture outcomes and on $`e_+`$. Their sum is $`h(t)`$.
 
-The following finite polynomial certificate proves dual feasibility. The [exact verifier](../verification/check_adaptive_single_copy.py) derives the coefficients from the displayed matrix and checks their signs by rational root isolation. Write $`L=\operatorname{tr}(D(t)C)I-M`$. Its principal minors are affine in $`\cos(2\phi)`$ because the only complex off-diagonal entry is $`L_{+-}`$. The determinant uses its square modulus and its real part with real coefficients. The two endpoint phases therefore suffice.
+The following finite polynomial certificate proves dual feasibility. The [exact verifier](../verification/check_adaptive_single_copy.py) derives the coefficients from the displayed matrix and checks their signs by rational root isolation. Write $`L=\mathrm{tr}(D(t)C)I-M`$. Its principal minors are affine in $`\cos(2\phi)`$ because the only complex off-diagonal entry is $`L_{+-}`$. The determinant uses its square modulus and its real part with real coefficients. The two endpoint phases therefore suffice.
 
 - The three diagonal entries and the two $`2\times2`$ minors that include the $`+`$ coordinate have nonnegative coefficients in $`p,q,r`$ after homogenization using $`p+q+r=1`$.
 - The other $`2\times2`$ minor equals a nonnegative multiple of $`(q-r)^2`$ on $`p=0`$. Its additional terms involving $`p`$ have nonnegative coefficients.
@@ -132,7 +132,7 @@ The main-interval trace satisfies $`h(t)\le g(t)`$. First, $`g(t)-T(t)>0`$ on $`
 
 has a double zero by tangency. Exact rational enclosures of the radicals in its coefficients verify $`a>0`$, $`2a+b\lt0`$ and $`a+b+c>0`$. The quadratic is decreasing and positive on $`[0,1]`$, which proves the inequality after taking the positive square root.
 
-At $`t=0`$ a separate feasible dual is $`D(0)=\operatorname{diag}(523/10,523/10,337/10)`$. In the orthonormal basis of the observed rays and their perpendicular ray, the score diagonal is $`(28-4p+4q,\ 28+4p-4q,\ 52-24r)`$. The off-diagonal entries after phase conjugation are $`-10\sqrt{pq},-14\sqrt{pr},-14\sqrt{qr}`$. At fixed $`r`$, the diagonal entries and the two minors involving the perpendicular coordinate are affine in $`p-q`$. The remaining minor and full determinant are affine in $`pq`$. Checking the endpoint masses $`p=0,(1-r)/2,1-r`$ therefore suffices. The verifier checks the resulting univariate polynomials on $`0\le r\le1`$. The trace of this dual is $`1383/10`$.
+At $`t=0`$ a separate feasible dual is $`D(0)=\mathrm{diag}(523/10,523/10,337/10)`$. In the orthonormal basis of the observed rays and their perpendicular ray, the score diagonal is $`(28-4p+4q,\ 28+4p-4q,\ 52-24r)`$. The off-diagonal entries after phase conjugation are $`-10\sqrt{pq},-14\sqrt{pr},-14\sqrt{qr}`$. At fixed $`r`$, the diagonal entries and the two minors involving the perpendicular coordinate are affine in $`p-q`$. The remaining minor and full determinant are affine in $`pq`$. Checking the endpoint masses $`p=0,(1-r)/2,1-r`$ therefore suffices. The verifier checks the resulting univariate polynomials on $`0\le r\le1`$. The trace of this dual is $`1383/10`$.
 
 For a fixed third ray in the $`(e_+,e_-,e_0)`$ coordinates, $`M`$ is matrix convex in $`t`$. The coefficient matrix of $`t^2`$ has diagonal entries at least $`5,5,4`$ and off-diagonal row sums at most $`3,3,2`$ in absolute value. Interpolating the endpoint duals at $`0`$ and $`1/5`$ gives a feasible dual throughout that small-overlap interval. Its trace interpolates between $`1383/10`$ and $`h(1/5)`$. The slack from $`g`$ at each endpoint exceeds $`g_2/100`$ by the same rational enclosures, and $`g_2/100`$ bounds the maximum excess of the secant of $`g`$ over $`g`$. Thus this interpolated dual also has trace at most $`g(t)`$.
 
