@@ -15,7 +15,7 @@ for one and two batches respectively. In particular $`m=\lceil\sqrt d\rceil`$ gi
 Take a uniform prior on the real sphere of dimension $`2d-1`$ and condition on private randomness. For a history with posterior density $`f`$ relative to uniform measure, let $`F`$ be its spherical Fisher information, the posterior mean of the squared norm of the gradient of $`\log f`$. For a fixed positive contraction $`D`$ write $`w=u^\dagger D u`$. Tangential projection and the quadratic spherical harmonic identity give
 
 ```math
-\|\nabla w\|^2=4(u^\dagger D^2 u-w^2)\le4w,\qquad
+\nabla w\cdot\nabla w=4(u^\dagger D^2 u-w^2)\le4w,\qquad
 \Delta w=-4d(w-\mathrm{tr}(D)/d).
 ```
 
@@ -45,7 +45,7 @@ From $`F=0`$, a cap $`N`$ yields $`\mathbb E F_1\le CNm/d^2`$ and $`\mathbb E F_
 
 ## Resolving a projection without a logarithmic loss
 
-Choose a random $`k`$-dimensional subspace and write $`v`$ for the projection of $`u`$, $`s=\|v\|^2`$. Use $`k=d`$ for one batch or $`k=\lceil\sqrt{dm}\rceil`$ for two. With probability at least $`0.99`$ for all sufficiently large d, $`s\ge k/(2d)`$, uniformly for each input. Indeed the Haar coordinate powers have mean prefix sum $`k/d`$ and variance $`k(d-k)/(d^2(d+1))`$.
+Choose a random $`k`$-dimensional subspace and write $`v`$ for the projection of $`u`$, $`s=v^\dagger v`$. Use $`k=d`$ for one batch or $`k=\lceil\sqrt{dm}\rceil`$ for two. With probability at least $`0.99`$ for all sufficiently large d, $`s\ge k/(2d)`$, uniformly for each input. Indeed the Haar coordinate powers have mean prefix sum $`k/d`$ and variance $`k(d-k)/(d^2(d+1))`$.
 
 In that subspace, on each new copy use an independent Haar basis, keep $`l=m-1`$ named projectors, and pool the remaining space in the last outcome. Record $`Y`$ equal to the reported projector or zero for the pool. Haar second moments give
 
@@ -75,7 +75,7 @@ Take $`t=l/(128d^2 k)`$ and a Euclidean $`1/4`$-net of size at most $`9^{2k}`$ b
 
 Complete $`r`$ to an orthonormal basis. Estimate the vector $`z=uu^\dagger r`$. For the $`r`$ coordinate use the port $`r`$. For every other basis vector $`e`$ use the four ports $`(r\pm e)/\sqrt2`$ and $`(r\pm i e)/\sqrt2`$, each as a separate binary POVM. Half the differences of the corresponding squared overlaps are the real and imaginary parts of $`e^\dagger z`$. For each port estimate squared overlap by $`1-(d-1)f`$, where $`f`$ is its empirical click frequency. With $`h`$ repetitions its variance is at most $`(d-1)/h`$.
 
-Thus the mean squared vector error is at most $`C d^2/h`$. Take $`h=\lceil C_1 d^3/k\rceil`$. Since $`\|z\|^2\ge 7k/(16d)`$ on the first success event, Markov's inequality gives relative norm error at most $`1/4`$ except with probability $`0.02`$ for sufficiently large $`C_1`$. Normalizing the estimate gives squared overlap at least $`1-1/16`$ by projecting $`z`$ onto the estimated line. A zero estimate can return an arbitrary ray. All failure probabilities together are below $`0.1`$. The second cost is $`O(d^4/k)`$, balancing the first cost at the claimed order.
+Thus the mean squared vector error is at most $`C d^2/h`$. Take $`h=\lceil C_1 d^3/k\rceil`$. Since $`z^\dagger z\ge 7k/(16d)`$ on the first success event, Markov's inequality gives relative norm error at most $`1/4`$ except with probability $`0.02`$ for sufficiently large $`C_1`$. Normalizing the estimate gives squared overlap at least $`1-1/16`$ by projecting $`z`$ onto the estimated line. A zero estimate can return an arbitrary ray. All failure probabilities together are below $`0.1`$. The second cost is $`O(d^4/k)`$, balancing the first cost at the claimed order.
 
 ## Scope and sources
 
