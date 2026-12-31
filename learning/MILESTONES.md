@@ -369,3 +369,7 @@ Each milestone is a conceptual target, rather than a claim to cover every techni
 **Conceptual connection:** The same ray loss enables a fair specimen comparison while each theorem retains its own source, controls and accounting. The collective construction credits the inherited Keyl measurement. The calibration guarantee measures the gain in specimens under its declared assumptions.
 
 **Source pointers:** Anchor §6 for statistical scope, [collective theorem](../science/collective-minimax.md), [three-qutrit hierarchy](../science/measurement-hierarchy.md), [calibration proof](../science/calibration.md) and [verification scope](../verification/README.md).
+
+## Applying the final milestone to [finding a dark direction with limited labels](../science/pooled-feedback.md)
+
+Use John Watrous, [*The Theory of Quantum Information*, chapter 7](https://cs.uwaterloo.ca/~watrous/TQI/TQI.7.pdf) (Cambridge, 2018) for unitary averaging and the symmetric subspace. Compute the second moment of a reported Haar projector and locate the smallest eigenvector of the pooled estimate. Compare your calculation with the [finite check](../verification/check_pooled_feedback.py).
