@@ -4,6 +4,10 @@
 
 For any dimension and specimen budget, the [collective minimax theorem](science/collective-minimax.md) gives the exact risk and a finite measurement attaining it. In dimension $`d\ge3`$, separate measurements are optimal through $`d-1`$ specimens. At $`d`$ specimens, attaining the optimum requires a measurement across all $`d`$.
 
+## [Finding a dark direction with limited labels](science/pooled-feedback.md)
+
+At ⌈√d⌉ labels per copy, one feedback pause reduces the copy exponent from 7/2 to 13/4 for squared overlap at least one half and success probability 0.9. The [joint analysis](science/pooled-feedback.md) connects this model with [Photon-Feedback-Focusing](https://github.com/GoGoKo699/Photon-Feedback-Focusing).
+
 ## Three qutrits
 
 Two qutrits give exact risk $`23/40`$ with either separate or collective measurements. At three specimens the [measurement hierarchy](science/measurement-hierarchy.md) gives four distinct levels.
